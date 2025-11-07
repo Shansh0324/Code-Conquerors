@@ -69,6 +69,13 @@
     }
   }
 
+  .hero-title {
+    &::before,
+    &::after {
+      display: none;
+    }
+  }
+
   .text-stroke {
     -webkit-text-stroke: 1px white;
     color: transparent;
@@ -77,18 +84,27 @@
   .btn {
     background: linear-gradient(#000, #000) padding-box,
         var(--color-gradient) border-box;
+    transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #fff;
   }
 
   .btn:hover {
-    background: var(--color-gradient) padding-box,
+    background: linear-gradient(#fff, #fff) padding-box,
         var(--color-gradient) border-box;
-    color: #fff;
+    color: #000;
   }
 
   .btn-light {
     background: linear-gradient(#fff, #fff) padding-box,
         var(--color-gradient) border-box;
     color: black;
+    transition: background 0.4s cubic-bezier(0.4, 0, 0.2, 1), color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .btn-light:hover {
+    background: linear-gradient(#000, #000) padding-box,
+        var(--color-gradient) border-box;
+    color: #fff;
   }
 
   @keyframes marquee {
